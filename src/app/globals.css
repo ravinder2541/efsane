@@ -87,11 +87,11 @@
   }
   
   .section-padding {
-    @apply py-16 px-4 sm:px-6 lg:px-12;
+    @apply py-16 px-4 sm:px-6 lg:px-8;
   }
   
   .container-max {
-    @apply w-full;
+    @apply max-w-7xl mx-auto;
   }
   
   .text-gradient {
