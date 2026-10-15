@@ -116,7 +116,7 @@ export default function Footer() {
           <div className="lg:pr-10 text-center md:text-left">
             <Link href={locale === "en" ? "/en" : "/"} className="inline-block no-underline">
               <Image
-                src="/logo.png?v=2"
+                src={`/logo.png?v=${process.env.NEXT_PUBLIC_LOGO_VERSION}`}
                 alt="Efsane Gasthaus Rudolph"
                 width={2172}
                 height={724}

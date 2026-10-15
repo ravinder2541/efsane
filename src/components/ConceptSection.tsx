@@ -14,22 +14,22 @@ const content: Record<'de' | 'en', {
     eyebrow: 'UNSER KONZEPT',
     heading: ['Authentische Hessische', 'Hausmannskost'],
     intro:
-      'Unser Konzept ist einfach: Wir servieren authentische hessische Hausmannskost – wie in guten alten Zeiten. Dabei greifen wir auf überlieferte Rezepte zurück und bewahren so ein kulinarisches Erbe, das nicht in Vergessenheit geraten darf.',
+      'Unser Konzept ist einfach: authentische hessische Hausmannskost – wie in guten alten Zeiten.',
     points: [
       {
         icon: Sprout,
         title: 'Frisch & Regional',
-        text: 'Unsere Zutaten stammen bevorzugt aus Hessen – von regionalen Viehzüchtern, Landwirten und Erzeugern. So garantieren wir Frische, Qualität und Nachhaltigkeit.',
+        text: 'Zutaten bevorzugt aus Hessen.',
       },
       {
         icon: BookOpen,
         title: 'Überlieferte Rezepte',
-        text: 'Wir greifen auf überlieferte Rezepte zurück und bewahren so ein kulinarisches Erbe, das nicht in Vergessenheit geraten darf.',
+        text: 'Kochen nach alten Familienrezepten.',
       },
       {
         icon: ChefHat,
         title: 'Nur im Ausnahmefall',
-        text: 'Nur bei Engpässen – etwa wegen Ernteausfällen oder Streiks – setzen wir geprüfte, hochwertige Konvenienz-Produkte ein, die den hohen Standards unseres Küchenchefs entsprechen.',
+        text: 'Konvenienz-Produkte nur bei Engpässen.',
       },
     ],
   },
@@ -37,22 +37,22 @@ const content: Record<'de' | 'en', {
     eyebrow: 'OUR CONCEPT',
     heading: ['Authentic Hessian', 'Home-Style Cooking'],
     intro:
-      'Our concept is simple: we serve authentic Hessian home-style cooking just like in the good old days. We draw on traditional recipes, preserving a culinary heritage that must not be allowed to fade into oblivion.',
+      'Our concept is simple: authentic Hessian home-style cooking – just like in the good old days.',
     points: [
       {
         icon: Sprout,
         title: 'Fresh & Regional',
-        text: 'Our ingredients come primarily from regional livestock farmers, growers, and producers throughout Hesse, ensuring freshness, quality, and sustainability.',
+        text: 'Ingredients mainly from Hesse.',
       },
       {
         icon: BookOpen,
         title: 'Traditional Recipes',
-        text: 'We draw on traditional recipes, preserving a culinary heritage that must not be allowed to fade into oblivion.',
+        text: 'Cooked from time-honoured recipes.',
       },
       {
         icon: ChefHat,
         title: 'Only When Necessary',
-        text: 'Only in exceptional situations, such as supply shortages caused by crop failures or strikes, do we use carefully selected, high-quality convenience products that meet the strict standards of our head chef.',
+        text: 'Convenience products only in shortages.',
       },
     ],
   },
@@ -96,7 +96,7 @@ export default function ConceptSection({ locale = 'de' }: { locale?: 'de' | 'en'
               <LeafMark className="w-7 hero:w-[calc(var(--u)*2.4)] h-auto" />
               <span className="h-px flex-1 bg-[#c9a25e]"></span>
             </div>
-            <p className="mt-1 hero:mt-[calc(var(--u)*0.6)] font-sans font-medium tracking-[0.18em] text-sm hero:text-[length:calc(var(--u)*1.55)]">
+            <p className="mt-1 hero:mt-[calc(var(--u)*0.6)] font-sans font-medium tracking-[0.18em] text-base hero:text-[length:max(1.25rem,calc(var(--u)*1.83))]">
               {t.eyebrow}
             </p>
           </div>
@@ -108,7 +108,7 @@ export default function ConceptSection({ locale = 'de' }: { locale?: 'de' | 'en'
 
           <span className="block mx-auto hero:mx-0 mt-[1.6svh] hero:mt-[calc(var(--u)*1.4)] w-20 hero:w-[calc(var(--u)*7)] h-[3px] rounded-full bg-[#d4ab68]"></span>
 
-          <p className="mt-[2svh] hero:mt-[calc(var(--u)*2.2)] font-sans text-[#2f2925] text-[length:min(3.6vw,1.8svh)] hero:text-[length:calc(var(--u)*1.32)] leading-[1.5]">
+          <p className="mt-[2svh] hero:mt-[calc(var(--u)*2.2)] font-sans text-[#2f2925] text-[length:min(3.6vw,1.8svh)] hero:text-[length:max(1.0625rem,calc(var(--u)*1.56))] leading-[1.5]">
             {t.intro}
           </p>
 
@@ -123,10 +123,10 @@ export default function ConceptSection({ locale = 'de' }: { locale?: 'de' | 'en'
                   <div className="mx-auto w-12 h-12 hero:w-[calc(var(--u)*5.2)] hero:h-[calc(var(--u)*5.2)] rounded-full border border-[#d4ab68] bg-[#fbf5ea]/70 flex items-center justify-center">
                     <Icon className="w-[50%] h-[50%] text-[#a5692a]" strokeWidth={1.4} />
                   </div>
-                  <h3 className="mt-2 hero:mt-[calc(var(--u)*1.2)] font-garamond font-semibold text-[#a5692a] text-[length:min(3.8vw,2.1svh)] hero:text-[length:calc(var(--u)*1.55)] leading-tight">
+                  <h3 className="mt-2 hero:mt-[calc(var(--u)*1.2)] font-garamond font-semibold text-[#a5692a] text-[length:min(3.8vw,2.1svh)] hero:text-[length:max(1.25rem,calc(var(--u)*1.83))] leading-tight">
                     {p.title}
                   </h3>
-                  <p className="hidden sm:block mt-1 hero:mt-[calc(var(--u)*0.6)] font-sans text-[#3a332d] text-xs hero:text-[length:calc(var(--u)*0.98)] leading-[1.45]">
+                  <p className="hidden sm:block mt-1 hero:mt-[calc(var(--u)*0.6)] font-sans text-[#3a332d] text-sm hero:text-[length:max(0.95rem,calc(var(--u)*1.16))] leading-[1.45]">
                     {p.text}
                   </p>
                 </div>

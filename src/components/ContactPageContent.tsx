@@ -134,7 +134,7 @@ const card = "rounded-xl border border-[#c9a25e]/60 bg-[#fffaf1]/85 backdrop-blu
 const solidBadge = "shrink-0 w-12 h-12 rounded-full bg-gradient-to-b from-[#8e1f25] to-[#6c1519] text-[#fbe9c4] flex items-center justify-center shadow-[0_3px_8px_rgba(80,20,20,0.3)]";
 const ringBadge = "shrink-0 w-12 h-12 rounded-full border border-[#c9a25e] bg-[#fbf3e3] text-[#7b1a1f] flex items-center justify-center";
 const inputClass =
-  "w-full rounded-lg border border-[#d6c098] bg-white/90 px-4 py-3 text-[#2b1a10] placeholder:text-[#9a8a78] font-garamond text-lg focus:outline-none focus:border-[#b08a45] focus:ring-2 focus:ring-[#c9a25e]/30 transition-colors";
+  "w-full rounded-lg border border-[#d6c098] bg-white/90 px-4 py-3 text-[#2b1a10] placeholder:text-[#9a8a78] font-garamond text-xl focus:outline-none focus:border-[#b08a45] focus:ring-2 focus:ring-[#c9a25e]/30 transition-colors";
 
 export default function ContactPageContent({ locale = "de" }: { locale?: "de" | "en" }) {
   const t = content[locale];
@@ -207,7 +207,7 @@ export default function ContactPageContent({ locale = "de" }: { locale?: "de" | 
         <div className="relative text-center">
           <Link
             href={t.back.href}
-            className="lg:absolute lg:left-0 lg:top-2 inline-flex items-center gap-3 mb-6 lg:mb-0 px-6 py-2 rounded-full border border-[#b08a45] bg-[#fffaf1]/70 text-[#7b1a1f] text-lg hover:bg-[#f3e6cf] transition-colors no-underline"
+            className="lg:absolute lg:left-0 lg:top-2 inline-flex items-center gap-3 mb-6 lg:mb-0 px-6 py-2 rounded-full border border-[#b08a45] bg-[#fffaf1]/70 text-[#7b1a1f] text-xl hover:bg-[#f3e6cf] transition-colors no-underline"
           >
             <ArrowLeft className="w-4 h-4" />
             {t.back.label}
@@ -256,7 +256,7 @@ export default function ContactPageContent({ locale = "de" }: { locale?: "de" | 
                     className={inputClass}
                     placeholder={t.fields[key].placeholder}
                   />
-                  {errors[key] && <p className="mt-1 text-[#b3261e] text-base">{errors[key]?.message}</p>}
+                  {errors[key] && <p className="mt-1 text-[#b3261e] text-lg">{errors[key]?.message}</p>}
                 </div>
               ))}
 
@@ -272,7 +272,7 @@ export default function ContactPageContent({ locale = "de" }: { locale?: "de" | 
                   placeholder={t.fields.message.placeholder}
                   rows={4}
                 />
-                {errors.message && <p className="mt-1 text-[#b3261e] text-base">{errors.message.message}</p>}
+                {errors.message && <p className="mt-1 text-[#b3261e] text-lg">{errors.message.message}</p>}
               </div>
 
               {/* Turnstile CAPTCHA */}
@@ -388,7 +388,7 @@ export default function ContactPageContent({ locale = "de" }: { locale?: "de" | 
                       <span className="w-14 h-14 rounded-full border border-[#c9a25e] bg-[#fbf3e3] text-[#7b1a1f] flex items-center justify-center">
                         <Icon className="w-7 h-7" strokeWidth={1.8} />
                       </span>
-                      <span className="mt-3 text-lg leading-snug">{label}</span>
+                      <span className="mt-3 text-xl leading-snug">{label}</span>
                     </li>
                   );
                 })}

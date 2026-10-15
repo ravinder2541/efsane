@@ -109,7 +109,7 @@ export default function ImpressumPage() {
                     <div className="text-[#3a332d] space-y-1">
                       <p>Montag - Sonntag</p>
                       <p>Nach Vereinbarung</p>
-                      <p className="text-sm text-[#8a7a68]">
+                      <p className="text-base text-[#8a7a68]">
                         Für Events und Veranstaltungen
                       </p>
                     </div>
@@ -119,7 +119,7 @@ export default function ImpressumPage() {
             </div>
 
             {/* Legal Information */}
-            <div className="prose prose-lg max-w-none prose-headings:font-serif prose-headings:text-[#2b1a10] prose-h2:text-[#7b1a1f] prose-p:text-[#3a332d] prose-li:text-[#3a332d] prose-strong:text-[#2b1a10] prose-a:text-[#7b1a1f] prose-li:marker:text-[#b08a45]">
+            <div className="prose prose-lg md:prose-xl max-w-none prose-headings:font-serif prose-headings:text-[#2b1a10] prose-h2:text-[#7b1a1f] prose-p:text-[#3a332d] prose-li:text-[#3a332d] prose-strong:text-[#2b1a10] prose-a:text-[#7b1a1f] prose-li:marker:text-[#b08a45]">
               <h2>Rechtliche Hinweise</h2>
 
               <h3>Umsatzsteuer-ID</h3>
@@ -199,7 +199,7 @@ export default function ImpressumPage() {
                 Verbraucherschlichtungsstelle teilzunehmen.
               </p>
 
-              <p className="text-sm text-[#6b5d50] mt-8">
+              <p className="text-base text-[#6b5d50] mt-8">
                 Stand: {new Date().toLocaleDateString("de-DE")}
               </p>
             </div>

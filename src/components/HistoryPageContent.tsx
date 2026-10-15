@@ -160,7 +160,7 @@ export default function HistoryPageContent({ locale = 'de' }: { locale?: 'de' | 
           <div className="lg:w-[45vw]">
             <Link
               href={t.back.href}
-              className="inline-flex items-center gap-2 text-[#a5692a] hover:text-[#7b1a1f] text-sm lg:text-[max(0.85rem,0.9vw)] font-medium transition-colors no-underline"
+              className="inline-flex items-center gap-2 text-[#a5692a] hover:text-[#7b1a1f] text-base lg:text-[max(0.85rem,0.9vw)] font-medium transition-colors no-underline"
             >
               <ArrowLeft className="w-4 h-4" />
               {t.back.label}
@@ -170,7 +170,7 @@ export default function HistoryPageContent({ locale = 'de' }: { locale?: 'de' | 
               <span className="block bg-gradient-to-b from-[#b07a35] to-[#8a5520] bg-clip-text text-transparent pb-[0.1em]">{t.title[1]}</span>
             </h1>
             <Flourish className="mt-2 w-56 lg:w-[15vw] h-auto text-[#b08a45]" />
-            <p className="mt-4 lg:mt-[1.4vw] max-w-md text-lg sm:text-xl lg:text-[max(1.05rem,1.35vw)] text-[#3a332d]">{t.subtitle}</p>
+            <p className="mt-4 lg:mt-[1.4vw] max-w-md text-xl sm:text-xl lg:text-[max(1.05rem,1.35vw)] text-[#3a332d]">{t.subtitle}</p>
           </div>
         </div>
       </section>
@@ -180,10 +180,10 @@ export default function HistoryPageContent({ locale = 'de' }: { locale?: 'de' | 
       <section className="relative bg-gradient-to-b from-[#f8f5f0] to-[#f8f1e6] lg:-mt-px">
         <div className="grid lg:grid-cols-[1fr_min(41vw,620px)] items-center">
           <div className="px-6 sm:px-10 lg:pl-[7.5vw] lg:pr-12 pt-10 pb-6 lg:py-20">
-            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-[#a5692a]">Gasthaus Rudolph</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.3em] text-[#a5692a]">Gasthaus Rudolph</p>
             <div className="mt-3"><Accent /></div>
             <SplitHeading text={t.story.title} className="mt-5 text-[2rem] sm:text-4xl lg:text-5xl" />
-            <div className="mt-6 space-y-5 text-lg leading-relaxed max-w-2xl">
+            <div className="mt-6 space-y-5 text-xl leading-relaxed max-w-2xl">
               {t.story.paragraphs.map((p) => (
                 <p key={p.slice(0, 24)}>{p}</p>
               ))}
@@ -210,7 +210,7 @@ export default function HistoryPageContent({ locale = 'de' }: { locale?: 'de' | 
           <div className="lg:pr-14 lg:border-r lg:border-[#c9a25e]/60">
             <Accent />
             <SplitHeading text={t.modern.title} className="mt-5 text-[2rem] sm:text-4xl lg:text-5xl" />
-            <div className="mt-6 space-y-5 text-lg leading-relaxed max-w-2xl">
+            <div className="mt-6 space-y-5 text-xl leading-relaxed max-w-2xl">
               {t.modern.paragraphs.map((p) => (
                 <p key={p.slice(0, 24)}>{p}</p>
               ))}
@@ -243,7 +243,7 @@ export default function HistoryPageContent({ locale = 'de' }: { locale?: 'de' | 
                 <span className="shrink-0 w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gradient-to-b from-[#c08a45] to-[#9a6526] text-[#fbf3e4] flex items-center justify-center shadow-[0_4px_10px_rgba(120,70,20,0.3)]">
                   <Icon className="w-6 h-6" strokeWidth={1.8} />
                 </span>
-                <p className="sm:mt-5 text-base leading-relaxed text-[#4a4038]">{text}</p>
+                <p className="sm:mt-5 text-lg leading-relaxed text-[#4a4038]">{text}</p>
               </li>
             )
           })}
@@ -255,7 +255,7 @@ export default function HistoryPageContent({ locale = 'de' }: { locale?: 'de' | 
         <div className="text-center max-w-3xl mx-auto">
           <h2 className="font-serif font-bold text-[#1f1a16] text-[2rem] sm:text-4xl lg:text-5xl">{t.rooms.title}</h2>
           <Flourish className="mx-auto mt-3 w-56 h-auto text-[#b08a45]" />
-          <p className="mt-5 text-lg leading-relaxed">{t.rooms.intro}</p>
+          <p className="mt-5 text-xl leading-relaxed">{t.rooms.intro}</p>
         </div>
         <div className="mt-8 lg:mt-10 grid gap-5 lg:gap-6 lg:grid-cols-2">
           {t.rooms.items.map((room, i) => {
@@ -267,7 +267,7 @@ export default function HistoryPageContent({ locale = 'de' }: { locale?: 'de' | 
                 </span>
                 <div>
                   <h3 className="font-serif font-bold text-2xl text-[#1f1a16]">{room.title}</h3>
-                  <p className="mt-2 text-lg leading-relaxed">{room.text}</p>
+                  <p className="mt-2 text-xl leading-relaxed">{room.text}</p>
                 </div>
               </div>
             )

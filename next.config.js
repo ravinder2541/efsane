@@ -1,5 +1,22 @@
+const crypto = require('crypto');
+const fs = require('fs');
+const path = require('path');
+
+// Cache-busting version for public/logo.png: changes automatically whenever the file is replaced
+const logoVersion = (() => {
+  try {
+    return crypto.createHash('md5').update(fs.readFileSync(path.join(__dirname, 'public/logo.png'))).digest('hex').slice(0, 8);
+  } catch {
+    return '1';
+  }
+})();
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  env: {
+    NEXT_PUBLIC_LOGO_VERSION: logoVersion,
+  },
+
 
   // Disable Icon
   devIndicators: {

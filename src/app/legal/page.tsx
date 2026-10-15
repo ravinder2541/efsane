@@ -95,7 +95,7 @@ export default function LegalPage() {
                     <div className="text-[#3a332d] space-y-1">
                       <p>Monday - Sunday</p>
                       <p>By appointment</p>
-                      <p className="text-sm text-[#8a7a68]">For events and celebrations</p>
+                      <p className="text-base text-[#8a7a68]">For events and celebrations</p>
                     </div>
                   </div>
                 </div>
@@ -103,7 +103,7 @@ export default function LegalPage() {
             </div>
 
             {/* Legal Information */}
-            <div className="prose prose-lg max-w-none prose-headings:font-serif prose-headings:text-[#2b1a10] prose-h2:text-[#7b1a1f] prose-p:text-[#3a332d] prose-li:text-[#3a332d] prose-strong:text-[#2b1a10] prose-a:text-[#7b1a1f] prose-li:marker:text-[#b08a45]">
+            <div className="prose prose-lg md:prose-xl max-w-none prose-headings:font-serif prose-headings:text-[#2b1a10] prose-h2:text-[#7b1a1f] prose-p:text-[#3a332d] prose-li:text-[#3a332d] prose-strong:text-[#2b1a10] prose-a:text-[#7b1a1f] prose-li:marker:text-[#b08a45]">
               
               <h2>Legal Information</h2>
               
@@ -163,7 +163,7 @@ export default function LegalPage() {
                 arbitration board.
               </p>
 
-              <p className="text-sm text-[#6b5d50] mt-8">
+              <p className="text-base text-[#6b5d50] mt-8">
                 Last updated: {new Date().toLocaleDateString('en-US')}
               </p>
             </div>

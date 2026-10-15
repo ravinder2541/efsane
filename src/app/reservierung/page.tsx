@@ -157,7 +157,7 @@ export default function ReservierungPage() {
           <div className="relative text-center">
             <Link
               href="/"
-              className="lg:absolute lg:left-0 lg:top-2 inline-flex items-center gap-3 mb-6 lg:mb-0 px-6 py-2 rounded-full border border-[#b08a45] bg-[#fffaf1]/70 text-[#7b1a1f] text-lg hover:bg-[#f3e6cf] transition-colors no-underline"
+              className="lg:absolute lg:left-0 lg:top-2 inline-flex items-center gap-3 mb-6 lg:mb-0 px-6 py-2 rounded-full border border-[#b08a45] bg-[#fffaf1]/70 text-[#7b1a1f] text-xl hover:bg-[#f3e6cf] transition-colors no-underline"
             >
               <ArrowLeft className="w-4 h-4" />
               Zurück zur Startseite
@@ -203,11 +203,11 @@ export default function ReservierungPage() {
                         type="text"
                         id="name"
                         {...register('name')}
-                        className={`w-full rounded-lg border bg-white/90 px-4 py-3 text-[#2b1a10] placeholder:text-[#9a8a78] font-garamond text-lg focus:outline-none focus:ring-2 focus:ring-[#c9a25e]/30 transition-colors ${errors.name ? 'border-[#b3261e]' : 'border-[#d6c098] focus:border-[#b08a45]'}`}
+                        className={`w-full rounded-lg border bg-white/90 px-4 py-3 text-[#2b1a10] placeholder:text-[#9a8a78] font-garamond text-xl focus:outline-none focus:ring-2 focus:ring-[#c9a25e]/30 transition-colors ${errors.name ? 'border-[#b3261e]' : 'border-[#d6c098] focus:border-[#b08a45]'}`}
                         placeholder="Ihr vollständiger Name"
                       />
                       {errors.name && (
-                        <p className="mt-1 text-[#b3261e] text-base">{errors.name.message}</p>
+                        <p className="mt-1 text-[#b3261e] text-lg">{errors.name.message}</p>
                       )}
                     </div>
 
@@ -219,11 +219,11 @@ export default function ReservierungPage() {
                         type="email"
                         id="email"
                         {...register('email')}
-                        className={`w-full rounded-lg border bg-white/90 px-4 py-3 text-[#2b1a10] placeholder:text-[#9a8a78] font-garamond text-lg focus:outline-none focus:ring-2 focus:ring-[#c9a25e]/30 transition-colors ${errors.email ? 'border-[#b3261e]' : 'border-[#d6c098] focus:border-[#b08a45]'}`}
+                        className={`w-full rounded-lg border bg-white/90 px-4 py-3 text-[#2b1a10] placeholder:text-[#9a8a78] font-garamond text-xl focus:outline-none focus:ring-2 focus:ring-[#c9a25e]/30 transition-colors ${errors.email ? 'border-[#b3261e]' : 'border-[#d6c098] focus:border-[#b08a45]'}`}
                         placeholder="ihre.email@beispiel.de"
                       />
                       {errors.email && (
-                        <p className="mt-1 text-[#b3261e] text-base">{errors.email.message}</p>
+                        <p className="mt-1 text-[#b3261e] text-lg">{errors.email.message}</p>
                       )}
                     </div>
 
@@ -235,11 +235,11 @@ export default function ReservierungPage() {
                         type="tel"
                         id="phone"
                         {...register('phone')}
-                        className={`w-full rounded-lg border bg-white/90 px-4 py-3 text-[#2b1a10] placeholder:text-[#9a8a78] font-garamond text-lg focus:outline-none focus:ring-2 focus:ring-[#c9a25e]/30 transition-colors ${errors.phone ? 'border-[#b3261e]' : 'border-[#d6c098] focus:border-[#b08a45]'}`}
+                        className={`w-full rounded-lg border bg-white/90 px-4 py-3 text-[#2b1a10] placeholder:text-[#9a8a78] font-garamond text-xl focus:outline-none focus:ring-2 focus:ring-[#c9a25e]/30 transition-colors ${errors.phone ? 'border-[#b3261e]' : 'border-[#d6c098] focus:border-[#b08a45]'}`}
                         placeholder="06196 23640"
                       />
                       {errors.phone && (
-                        <p className="mt-1 text-[#b3261e] text-base">{errors.phone.message}</p>
+                        <p className="mt-1 text-[#b3261e] text-lg">{errors.phone.message}</p>
                       )}
                     </div>
                   </div>
@@ -259,11 +259,11 @@ export default function ReservierungPage() {
                         type="date"
                         id="date"
                         {...register('date')}
-                        className={`w-full rounded-lg border bg-white/90 px-4 py-3 text-[#2b1a10] placeholder:text-[#9a8a78] font-garamond text-lg focus:outline-none focus:ring-2 focus:ring-[#c9a25e]/30 transition-colors ${errors.date ? 'border-[#b3261e]' : 'border-[#d6c098] focus:border-[#b08a45]'}`}
+                        className={`w-full rounded-lg border bg-white/90 px-4 py-3 text-[#2b1a10] placeholder:text-[#9a8a78] font-garamond text-xl focus:outline-none focus:ring-2 focus:ring-[#c9a25e]/30 transition-colors ${errors.date ? 'border-[#b3261e]' : 'border-[#d6c098] focus:border-[#b08a45]'}`}
                         min={new Date().toISOString().split('T')[0]}
                       />
                       {errors.date && (
-                        <p className="mt-1 text-[#b3261e] text-base">{errors.date.message}</p>
+                        <p className="mt-1 text-[#b3261e] text-lg">{errors.date.message}</p>
                       )}
                     </div>
 
@@ -275,12 +275,12 @@ export default function ReservierungPage() {
                         type="time"
                         id="time"
                         {...register('time')}
-                        className={`w-full rounded-lg border bg-white/90 px-4 py-3 text-[#2b1a10] placeholder:text-[#9a8a78] font-garamond text-lg focus:outline-none focus:ring-2 focus:ring-[#c9a25e]/30 transition-colors ${errors.time ? 'border-[#b3261e]' : 'border-[#d6c098] focus:border-[#b08a45]'}`}
+                        className={`w-full rounded-lg border bg-white/90 px-4 py-3 text-[#2b1a10] placeholder:text-[#9a8a78] font-garamond text-xl focus:outline-none focus:ring-2 focus:ring-[#c9a25e]/30 transition-colors ${errors.time ? 'border-[#b3261e]' : 'border-[#d6c098] focus:border-[#b08a45]'}`}
                         step="900"
                         placeholder="13:00"
                       />
                       {errors.time && (
-                        <p className="mt-1 text-[#b3261e] text-base">{errors.time.message}</p>
+                        <p className="mt-1 text-[#b3261e] text-lg">{errors.time.message}</p>
                       )}
                     </div>
 
@@ -292,16 +292,16 @@ export default function ReservierungPage() {
                         type="number"
                         id="guests"
                         {...register('guests')}
-                        className={`w-full rounded-lg border bg-white/90 px-4 py-3 text-[#2b1a10] placeholder:text-[#9a8a78] font-garamond text-lg focus:outline-none focus:ring-2 focus:ring-[#c9a25e]/30 transition-colors ${errors.guests ? 'border-[#b3261e]' : 'border-[#d6c098] focus:border-[#b08a45]'}`}
+                        className={`w-full rounded-lg border bg-white/90 px-4 py-3 text-[#2b1a10] placeholder:text-[#9a8a78] font-garamond text-xl focus:outline-none focus:ring-2 focus:ring-[#c9a25e]/30 transition-colors ${errors.guests ? 'border-[#b3261e]' : 'border-[#d6c098] focus:border-[#b08a45]'}`}
                         min="1"
                         max="300"
                         placeholder="1"
                       />
                       {errors.guests && (
-                        <p className="mt-1 text-[#b3261e] text-base">{errors.guests.message}</p>
+                        <p className="mt-1 text-[#b3261e] text-lg">{errors.guests.message}</p>
                       )}
                       {watchedGuests > 50 && (
-                        <p className="mt-1 text-base text-[#7b1a1f]">
+                        <p className="mt-1 text-lg text-[#7b1a1f]">
                           Für größere Veranstaltungen kontaktieren Sie uns bitte telefonisch.
                         </p>
                       )}
@@ -315,7 +315,7 @@ export default function ReservierungPage() {
                     <select
                       id="eventType"
                       {...register('eventType')}
-                      className={`w-full rounded-lg border bg-white/90 px-4 py-3 text-[#2b1a10] placeholder:text-[#9a8a78] font-garamond text-lg focus:outline-none focus:ring-2 focus:ring-[#c9a25e]/30 transition-colors appearance-none pr-10 ${errors.eventType ? 'border-[#b3261e]' : 'border-[#d6c098] focus:border-[#b08a45]'}`}
+                      className={`w-full rounded-lg border bg-white/90 px-4 py-3 text-[#2b1a10] placeholder:text-[#9a8a78] font-garamond text-xl focus:outline-none focus:ring-2 focus:ring-[#c9a25e]/30 transition-colors appearance-none pr-10 ${errors.eventType ? 'border-[#b3261e]' : 'border-[#d6c098] focus:border-[#b08a45]'}`}
                     >
                       <option value="">Bitte wählen...</option>
                       <option value="business">Geschäftstermin</option>
@@ -323,7 +323,7 @@ export default function ReservierungPage() {
                       <option value="celebration">Besondere Feier</option>
                     </select>
                     {errors.eventType && (
-                      <p className="mt-1 text-[#b3261e] text-base">{errors.eventType.message}</p>
+                      <p className="mt-1 text-[#b3261e] text-lg">{errors.eventType.message}</p>
                     )}
                   </div>
                 </div>
@@ -336,12 +336,12 @@ export default function ReservierungPage() {
                   <textarea
                     id="specialRequests"
                     {...register('specialRequests')}
-                    className="w-full rounded-lg border bg-white/90 px-4 py-3 text-[#2b1a10] placeholder:text-[#9a8a78] font-garamond text-lg focus:outline-none focus:ring-2 focus:ring-[#c9a25e]/30 transition-colors border-[#d6c098] focus:border-[#b08a45] resize-y flex-1 min-h-[7rem]"
+                    className="w-full rounded-lg border bg-white/90 px-4 py-3 text-[#2b1a10] placeholder:text-[#9a8a78] font-garamond text-xl focus:outline-none focus:ring-2 focus:ring-[#c9a25e]/30 transition-colors border-[#d6c098] focus:border-[#b08a45] resize-y flex-1 min-h-[7rem]"
                     placeholder="Haben Sie besondere Wünsche oder Anforderungen? (z.B. Dekoration, Menüwünsche, Allergien, etc.)"
                     rows={4}
                   />
                   {errors.specialRequests && (
-                    <p className="mt-1 text-[#b3261e] text-base">{errors.specialRequests.message}</p>
+                    <p className="mt-1 text-[#b3261e] text-lg">{errors.specialRequests.message}</p>
                   )}
                 </div>
 
@@ -393,7 +393,7 @@ export default function ReservierungPage() {
                   <span className="shrink-0 w-11 h-11 rounded-full border border-[#c9a25e] bg-[#fbf3e3] text-[#7b1a1f] flex items-center justify-center"><Users className="w-5 h-5" strokeWidth={1.8} /></span>
                   <div>
                     <h3 className="text-xl font-bold text-[#2b1a10] leading-tight">Bis zu 300 Gäste</h3>
-                    <p className="text-base text-[#5a4636]">Perfekt für große Veranstaltungen</p>
+                    <p className="text-lg text-[#5a4636]">Perfekt für große Veranstaltungen</p>
                   </div>
                 </div>
 
@@ -401,7 +401,7 @@ export default function ReservierungPage() {
                   <span className="shrink-0 w-11 h-11 rounded-full border border-[#c9a25e] bg-[#fbf3e3] text-[#7b1a1f] flex items-center justify-center"><Car className="w-5 h-5" strokeWidth={1.8} /></span>
                   <div>
                     <h3 className="text-xl font-bold text-[#2b1a10] leading-tight">70+ Parkplätze</h3>
-                    <p className="text-base text-[#5a4636]">Kostenlose Parkplätze verfügbar</p>
+                    <p className="text-lg text-[#5a4636]">Kostenlose Parkplätze verfügbar</p>
                   </div>
                 </div>
 
@@ -409,7 +409,7 @@ export default function ReservierungPage() {
                   <span className="shrink-0 w-11 h-11 rounded-full border border-[#c9a25e] bg-[#fbf3e3] text-[#7b1a1f] flex items-center justify-center"><Calendar className="w-5 h-5" strokeWidth={1.8} /></span>
                   <div>
                     <h3 className="text-xl font-bold text-[#2b1a10] leading-tight">Flexible Termine</h3>
-                    <p className="text-base text-[#5a4636]">Auch außerhalb der Öffnungszeiten</p>
+                    <p className="text-lg text-[#5a4636]">Auch außerhalb der Öffnungszeiten</p>
                   </div>
                 </div>
               </div>
@@ -426,7 +426,7 @@ export default function ReservierungPage() {
                     <span className="shrink-0 w-11 h-11 rounded-full border border-[#c9a25e] bg-[#fbf3e3] text-[#7b1a1f] flex items-center justify-center"><Phone className="w-5 h-5" strokeWidth={1.8} /></span>
                     <div>
                       <p className="text-xl font-semibold text-[#2b1a10] leading-tight">06196 23640</p>
-                      <p className="text-base text-[#5a4636]">Mi-So: 16:00-22:00, Mo-Di: Geschlossen</p>
+                      <p className="text-lg text-[#5a4636]">Mi-So: 16:00-22:00, Mo-Di: Geschlossen</p>
                     </div>
                   </div>
 
@@ -434,7 +434,7 @@ export default function ReservierungPage() {
                     <span className="shrink-0 w-11 h-11 rounded-full border border-[#c9a25e] bg-[#fbf3e3] text-[#7b1a1f] flex items-center justify-center"><Mail className="w-5 h-5" strokeWidth={1.8} /></span>
                     <div>
                       <p className="text-xl font-semibold text-[#2b1a10] leading-tight">info@efsane-events.de</p>
-                      <p className="text-base text-[#5a4636]">Wir antworten innerhalb von 24h</p>
+                      <p className="text-lg text-[#5a4636]">Wir antworten innerhalb von 24h</p>
                     </div>
                   </div>
 
@@ -442,7 +442,7 @@ export default function ReservierungPage() {
                     <span className="shrink-0 w-11 h-11 rounded-full border border-[#c9a25e] bg-[#fbf3e3] text-[#7b1a1f] flex items-center justify-center"><MapPin className="w-5 h-5" strokeWidth={1.8} /></span>
                     <div>
                       <p className="text-xl font-semibold text-[#2b1a10] leading-tight">Alt Niederhofheim 30</p>
-                      <p className="text-base text-[#5a4636]">65835 Liederbach am Taunus</p>
+                      <p className="text-lg text-[#5a4636]">65835 Liederbach am Taunus</p>
                     </div>
                   </div>
                 </div>
@@ -455,7 +455,7 @@ export default function ReservierungPage() {
     Öffnungszeiten
   </h3>
 
-  <div className="text-lg space-y-2">
+  <div className="text-xl space-y-2">
     <div className="flex justify-between">
       <span>Dienstag - Samstag:</span>
       <span>16:00 - 22:00</span>

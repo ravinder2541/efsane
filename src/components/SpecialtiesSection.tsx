@@ -119,7 +119,7 @@ function NumberOrnament({ n }: { n: number }) {
         <line x1="0" y1="5" x2="66" y2="5" stroke="currentColor" strokeWidth="1" />
         <path d="M66 1.5 L74 5 L66 8.5 L68.5 5 Z" fill="currentColor" />
       </svg>
-      <span className="font-garamond font-semibold text-sm hero:text-[length:calc(var(--u)*1.05)] tracking-wider">
+      <span className="font-garamond font-semibold text-base hero:text-[length:max(1.0625rem,calc(var(--u)*1.24))] tracking-wider">
         {String(n).padStart(2, '0')}
       </span>
       <svg viewBox="0 0 80 10" className="w-14 hero:w-[calc(var(--u)*5)] h-auto rotate-180" aria-hidden="true">
@@ -159,13 +159,13 @@ function SpecialtyCard({ card, index }: { card: Card; index: number }) {
 
         {/* Text */}
         <div className="flex-1 flex flex-col items-center text-center px-3 pt-2 pb-3 hero:px-[calc(var(--u)*1.4)] hero:pt-[calc(var(--u)*0.8)] hero:pb-[calc(var(--u)*1.1)]">
-          <h3 className="font-garamond font-semibold text-[#f3e6cf] text-[length:min(6.5vw,3.1svh)] hero:text-[length:calc(var(--u)*1.85)] leading-[1.1]">
+          <h3 className="font-garamond font-semibold text-[#f3e6cf] text-[length:min(6.5vw,3.1svh)] hero:text-[length:max(1.25rem,calc(var(--u)*2.18))] leading-[1.1]">
             {card.title[0]}
             <br />
             {card.title[1]}
           </h3>
           <LineOrnament className="mt-2 hero:mt-[calc(var(--u)*0.6)] w-36 hero:w-[calc(var(--u)*13)] h-auto text-[#b8904f]" />
-          <p className="mt-2 hero:mt-[calc(var(--u)*0.7)] font-garamond font-medium text-[#eadbc0]/90 text-[length:min(4.2vw,2.1svh)] hero:text-[length:calc(var(--u)*1.12)] leading-[1.35]">
+          <p className="mt-2 hero:mt-[calc(var(--u)*0.7)] font-garamond font-medium text-[#eadbc0]/90 text-[length:min(4.2vw,2.1svh)] hero:text-[length:max(1.0625rem,calc(var(--u)*1.32))] leading-[1.35]">
             {card.text}
           </p>
           <div className="mt-auto pt-2 hero:pt-[calc(var(--u)*0.8)]">
@@ -193,7 +193,7 @@ export default function SpecialtiesSection({ locale = 'de' }: { locale?: 'de' | 
       <div className="relative z-10 flex-1 flex flex-col justify-center gap-[3svh] pt-14 pb-6 hero:pt-[calc(var(--u)*6.5)] hero:pb-[calc(var(--u)*3)] hero:gap-[calc(var(--u)*2.2)]">
         {/* Heading */}
         <div className="px-5 text-center">
-          <p className="flex items-center justify-center gap-3 hero:gap-[calc(var(--u)*1.2)] font-cinzel font-semibold text-[#c9a25e] tracking-[0.3em] text-[11px] sm:text-xs hero:text-[length:calc(var(--u)*1.05)]">
+          <p className="flex items-center justify-center gap-3 hero:gap-[calc(var(--u)*1.2)] font-cinzel font-semibold text-[#c9a25e] tracking-[0.3em] text-[11px] sm:text-xs hero:text-[length:max(1.0625rem,calc(var(--u)*1.24))]">
             <span className="block w-6 hero:w-[calc(var(--u)*2.4)] h-px bg-current"></span>
             {t.eyebrow}
             <span className="block w-6 hero:w-[calc(var(--u)*2.4)] h-px bg-current"></span>
@@ -202,7 +202,7 @@ export default function SpecialtiesSection({ locale = 'de' }: { locale?: 'de' | 
             {t.title} <span className="font-normal italic text-[#c9a25e]">&amp;</span>{' '}
             <span className="font-script font-normal text-[#d4ab68] text-[1.12em] whitespace-nowrap">{t.script}</span>
           </h2>
-          <p className="mt-2 hero:mt-[calc(var(--u)*0.8)] mx-auto max-w-xl hero:max-w-[calc(var(--u)*40)] font-garamond font-medium text-[#eadbc0] text-[length:min(4.3vw,2.2svh)] hero:text-[length:calc(var(--u)*1.3)] leading-[1.35]">
+          <p className="mt-2 hero:mt-[calc(var(--u)*0.8)] mx-auto max-w-xl hero:max-w-[calc(var(--u)*40)] font-garamond font-medium text-[#eadbc0] text-[length:min(4.3vw,2.2svh)] hero:text-[length:max(1.0625rem,calc(var(--u)*1.53))] leading-[1.35]">
             {t.intro}
           </p>
           <LineOrnament className="mx-auto mt-3 hero:mt-[calc(var(--u)*1)] w-48 hero:w-[calc(var(--u)*16)] h-auto text-[#b8904f]" />

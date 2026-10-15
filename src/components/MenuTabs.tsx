@@ -217,15 +217,15 @@ export default function MenuTabs({ categories, language = 'de', intro }: MenuTab
               <div className="shrink-0">
                 <Link
                   href={intro.back.href}
-                  className="inline-flex items-center gap-2 text-[#e6c27a] hover:text-[#f6dca0] text-base transition-colors no-underline"
+                  className="inline-flex items-center gap-2 text-[#e6c27a] hover:text-[#f6dca0] text-lg transition-colors no-underline"
                 >
                   <ArrowLeft className="w-4 h-4" />
                   {intro.back.label}
                 </Link>
-                <p className="mt-4 font-sans text-[#f3e6cf] uppercase tracking-[0.35em] text-sm">{intro.eyebrow}</p>
+                <p className="mt-4 font-sans text-[#f3e6cf] uppercase tracking-[0.35em] text-base">{intro.eyebrow}</p>
                 <h1 className="font-serif font-bold text-[#fbf3e4] text-5xl xl:text-6xl leading-tight">{intro.title}</h1>
                 <Flourish className="mt-1 w-40 h-auto text-[#c9a25e]" />
-                <p className="mt-3 font-sans text-[#f3e6cf]/90 text-[0.95rem] leading-relaxed">{intro.subtitle}</p>
+                <p className="mt-3 font-sans text-[#f3e6cf]/90 text-[1.1rem] leading-relaxed">{intro.subtitle}</p>
               </div>
             )}
 
@@ -236,7 +236,7 @@ export default function MenuTabs({ categories, language = 'de', intro }: MenuTab
             >
               {groups.map((group) => (
                 <div key={group.key} className="mb-5 last:mb-0">
-                  <h3 className="flex items-center gap-3 mb-2 font-sans text-xs font-semibold uppercase tracking-[0.25em] text-[#e6c27a]">
+                  <h3 className="flex items-center gap-3 mb-2 font-sans text-sm font-semibold uppercase tracking-[0.25em] text-[#e6c27a]">
                     {group.label}
                     <span className="h-px flex-1 bg-[#c9a25e]/40"></span>
                   </h3>
@@ -262,11 +262,11 @@ export default function MenuTabs({ categories, language = 'de', intro }: MenuTab
                             >
                               <Icon className="w-[50%] h-[50%]" strokeWidth={1.8} />
                             </span>
-                            <span className="lg:flex-1 lg:min-w-0 lg:whitespace-normal font-sans text-sm lg:text-[0.95rem] font-medium leading-tight">
+                            <span className="lg:flex-1 lg:min-w-0 lg:whitespace-normal font-sans text-base lg:text-[1.1rem] font-medium leading-tight">
                               {categoryLabel(category, group.short)}
                             </span>
                             <span
-                              className={`shrink-0 min-w-[1.75rem] h-7 px-1.5 rounded-full font-sans text-xs font-semibold flex items-center justify-center ${
+                              className={`shrink-0 min-w-[1.75rem] h-7 px-1.5 rounded-full font-sans text-sm font-semibold flex items-center justify-center ${
                                 active ? 'bg-[#fbf3e4] text-[#2b1a10] ring-1 ring-[#8a5a2b]/40' : 'bg-[#c9a25e]/25 text-[#f6dca0]'
                               }`}
                             >
@@ -297,7 +297,7 @@ export default function MenuTabs({ categories, language = 'de', intro }: MenuTab
             {/* Category header */}
             <div className="flex items-start gap-6">
               <div className="flex-1 min-w-0">
-                <p className="font-sans text-xs sm:text-sm font-semibold uppercase tracking-[0.3em] text-[#a5692a]">
+                <p className="font-sans text-sm sm:text-sm font-semibold uppercase tracking-[0.3em] text-[#a5692a]">
                   {activeIsBeverage ? (language === 'en' ? 'Beverages' : 'Getränke') : (language === 'en' ? 'Food' : 'Speisen')}
                 </p>
                 <h2 className="mt-1 font-serif font-bold text-[#1f1a16] text-4xl sm:text-5xl lg:text-6xl leading-tight">
@@ -305,7 +305,7 @@ export default function MenuTabs({ categories, language = 'de', intro }: MenuTab
                 </h2>
                 <Flourish className="mt-1 w-52 h-auto text-[#b08a45]" />
                 {description && (
-                  <p className="mt-3 max-w-2xl font-sans text-[#3a332d] text-base leading-relaxed">{description}</p>
+                  <p className="mt-3 max-w-2xl font-sans text-[#3a332d] text-lg leading-relaxed">{description}</p>
                 )}
               </div>
               <div className="hidden md:flex items-center gap-0 pt-6 text-[#b08a45]" aria-hidden="true">
@@ -340,10 +340,10 @@ export default function MenuTabs({ categories, language = 'de', intro }: MenuTab
                           {language === 'en' ? item.name_en : item.name_de}
                         </h3>
                         <div className="shrink-0 text-right">
-                          <div className="inline-block rounded-xl bg-[#f3dfb8] px-3 sm:px-4 py-1.5 font-sans font-bold text-[#6b3e12] text-lg sm:text-2xl leading-none">
+                          <div className="inline-block rounded-xl bg-[#f3dfb8] px-3 sm:px-4 py-1.5 font-sans font-bold text-[#6b3e12] text-xl sm:text-2xl leading-none">
                             €{item.price.toFixed(2)}
                           </div>
-                          {volume && <div className="mt-1 font-sans text-xs text-[#8a7a68]">{volume}</div>}
+                          {volume && <div className="mt-1 font-sans text-sm text-[#8a7a68]">{volume}</div>}
                         </div>
                       </div>
 
@@ -351,25 +351,25 @@ export default function MenuTabs({ categories, language = 'de', intro }: MenuTab
                       {(item.is_popular || item.is_vegetarian || item.is_vegan || !item.is_available) && (
                         <div className="flex flex-wrap gap-2 mt-2">
                           {item.is_popular && (
-                            <span className="inline-flex items-center px-3 py-0.5 rounded-full font-sans text-xs font-medium bg-[#f6e3c2] text-[#8a4b12]">
+                            <span className="inline-flex items-center px-3 py-0.5 rounded-full font-sans text-sm font-medium bg-[#f6e3c2] text-[#8a4b12]">
                               <Star className="w-3 h-3 mr-1" />
                               {language === 'en' ? 'Popular' : 'Beliebt'}
                             </span>
                           )}
                           {item.is_vegetarian && (
-                            <span className="inline-flex items-center px-3 py-0.5 rounded-full font-sans text-xs font-medium bg-green-100 text-green-800">
+                            <span className="inline-flex items-center px-3 py-0.5 rounded-full font-sans text-sm font-medium bg-green-100 text-green-800">
                               <Leaf className="w-3 h-3 mr-1" />
                               {language === 'en' ? 'Vegetarian' : 'Vegetarisch'}
                             </span>
                           )}
                           {item.is_vegan && (
-                            <span className="inline-flex items-center px-3 py-0.5 rounded-full font-sans text-xs font-medium bg-green-100 text-green-800">
+                            <span className="inline-flex items-center px-3 py-0.5 rounded-full font-sans text-sm font-medium bg-green-100 text-green-800">
                               <Cherry className="w-3 h-3 mr-1" />
                               Vegan
                             </span>
                           )}
                           {!item.is_available && (
-                            <span className="inline-flex items-center px-3 py-0.5 rounded-full font-sans text-xs font-medium bg-red-100 text-red-800">
+                            <span className="inline-flex items-center px-3 py-0.5 rounded-full font-sans text-sm font-medium bg-red-100 text-red-800">
                               {language === 'en' ? 'Unavailable' : 'Nicht verfügbar'}
                             </span>
                           )}
@@ -378,13 +378,13 @@ export default function MenuTabs({ categories, language = 'de', intro }: MenuTab
 
                       {/* Description */}
                       {itemDescription && (
-                        <p className="mt-2 max-w-3xl font-sans text-[#4a4038] text-[0.95rem] sm:text-base leading-relaxed">
+                        <p className="mt-2 max-w-3xl font-sans text-[#4a4038] text-[1.1rem] sm:text-base leading-relaxed">
                           {itemDescription}
                         </p>
                       )}
 
                       {/* Alternate language name */}
-                      <p className="mt-1.5 font-sans italic text-[#b0782f] text-sm sm:text-base">
+                      <p className="mt-1.5 font-sans italic text-[#b0782f] text-base sm:text-base">
                         {language === 'en' ? item.name_de : item.name_en}
                       </p>
                     </div>
@@ -394,7 +394,7 @@ export default function MenuTabs({ categories, language = 'de', intro }: MenuTab
             </ol>
 
             {showMiscellaneousNote && (
-              <div className="mt-6 flex items-start gap-2 border-t border-[#d9bf8f] pt-4 font-sans text-sm italic text-[#6b5d50]">
+              <div className="mt-6 flex items-start gap-2 border-t border-[#d9bf8f] pt-4 font-sans text-base italic text-[#6b5d50]">
                 <Info className="mt-0.5 h-4 w-4 flex-shrink-0 text-[#a5692a]" />
                 <p>
                   {language === 'en'
@@ -408,7 +408,7 @@ export default function MenuTabs({ categories, language = 'de', intro }: MenuTab
             {activeCategory.items.length === 0 && (
               <div className="text-center py-12">
                 <Star className="w-16 h-16 mx-auto mb-4 text-[#d9bf8f]" />
-                <p className="font-sans text-[#6b5d50] text-lg">
+                <p className="font-sans text-[#6b5d50] text-xl">
                   {language === 'en'
                     ? 'No items available in this category.'
                     : 'Keine Artikel in dieser Kategorie verfügbar.'}

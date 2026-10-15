@@ -137,7 +137,7 @@ export default function WelcomeSection({ locale = 'de' }: { locale?: 'de' | 'en'
 
       <div className="relative z-10 flex-1 flex flex-col justify-start hero:justify-center px-5 pt-14 pb-[100vw] hero:pt-24 hero:pb-[calc(var(--u)*3)] hero:pl-[calc(var(--u)*5.6)] hero:pr-0">
         <div className="hero:w-[calc(var(--u)*38)] text-center hero:text-left">
-          <p className="flex items-center justify-center hero:justify-start gap-3 hero:gap-[calc(var(--u)*0.9)] font-garamond font-semibold text-[#5a3a22] tracking-[0.18em] text-sm hero:text-[length:calc(var(--u)*1.25)]">
+          <p className="flex items-center justify-center hero:justify-start gap-3 hero:gap-[calc(var(--u)*0.9)] font-garamond font-semibold text-[#5a3a22] tracking-[0.18em] text-base hero:text-[length:max(1.0625rem,calc(var(--u)*1.47))]">
             <SideOrnament />
             {t.eyebrow}
             <SideOrnament flip />
@@ -150,13 +150,13 @@ export default function WelcomeSection({ locale = 'de' }: { locale?: 'de' | 'en'
 
           <Divider className="mx-auto hero:mx-0 hero:ml-[calc(var(--u)*3.4)] mt-[1.2svh] hero:mt-[calc(var(--u)*1)] w-56 hero:w-[calc(var(--u)*19)] h-auto text-[#8a5a2b]" />
 
-          <p className="mt-[1.6svh] hero:mt-[calc(var(--u)*1.4)] font-serif italic text-[#94642c] text-[length:min(5.6vw,2.8svh)] hero:text-[length:calc(var(--u)*2.05)] leading-[1.3]">
+          <p className="mt-[1.6svh] hero:mt-[calc(var(--u)*1.4)] font-serif italic text-[#94642c] text-[length:min(5.6vw,2.8svh)] hero:text-[length:max(1.25rem,calc(var(--u)*2.42))] leading-[1.3]">
             {t.tagline[0]}
             <br />
             {t.tagline[1]}
           </p>
 
-          <p className="mt-[1.4svh] hero:mt-[calc(var(--u)*1.2)] mx-auto max-w-xl hero:max-w-none font-sans text-[#4a4038] text-[length:min(3.8vw,1.9svh)] hero:text-[length:calc(var(--u)*1.1)] leading-[1.6]">
+          <p className="mt-[1.4svh] hero:mt-[calc(var(--u)*1.2)] mx-auto max-w-xl hero:max-w-none font-sans text-[#4a4038] text-[length:min(3.8vw,1.9svh)] hero:text-[length:max(1.0625rem,calc(var(--u)*1.3))] leading-[1.6]">
             {t.intro}
           </p>
 
@@ -174,12 +174,12 @@ export default function WelcomeSection({ locale = 'de' }: { locale?: 'de' | 'en'
                     <div className="mx-auto w-12 h-12 hero:w-[calc(var(--u)*4.6)] hero:h-[calc(var(--u)*4.6)] rounded-full bg-[radial-gradient(circle_at_40%_35%,#fffaf0,#f1e2c6)] border-2 border-[#d9b878] shadow-[0_3px_8px_rgba(120,80,30,0.2)] flex items-center justify-center">
                       <Icon className="w-[48%] h-[48%] text-[#6a1418]" strokeWidth={2} />
                     </div>
-                    <h3 className="mt-1.5 hero:mt-[calc(var(--u)*0.6)] font-serif font-semibold text-[#1c1410] text-[13px] sm:text-base hero:text-[length:calc(var(--u)*1.1)] leading-[1.2]">
+                    <h3 className="mt-1.5 hero:mt-[calc(var(--u)*0.6)] font-serif font-semibold text-[#1c1410] text-[15px] sm:text-base hero:text-[length:max(1.0625rem,calc(var(--u)*1.3))] leading-[1.2]">
                       {f.title[0]}
                       <br />
                       {f.title[1]}
                     </h3>
-                    <p className="hidden sm:block mt-1 hero:mt-[calc(var(--u)*0.4)] font-sans text-[#6b625a] text-xs hero:text-[length:calc(var(--u)*0.85)] leading-[1.45]">
+                    <p className="hidden sm:block mt-1 hero:mt-[calc(var(--u)*0.4)] font-sans text-[#6b625a] text-sm hero:text-[length:max(0.95rem,calc(var(--u)*1.0))] leading-[1.45]">
                       {f.text[0]}
                       <br />
                       {f.text[1]}
@@ -193,7 +193,7 @@ export default function WelcomeSection({ locale = 'de' }: { locale?: 'de' | 'en'
           <div className="mt-[3svh] hero:mt-[calc(var(--u)*2.4)] flex justify-center hero:justify-start">
             <Link
               href={t.button.href}
-              className="group inline-flex items-center justify-center gap-3 hero:gap-[calc(var(--u)*1.2)] w-full sm:w-auto hero:w-[calc(var(--u)*21)] px-8 py-3 hero:py-[calc(var(--u)*0.95)] rounded-md bg-gradient-to-b from-[#741a1e] to-[#4e0d10] border border-[#c9a25e] text-[#f6e3b8] font-serif text-lg hero:text-[length:calc(var(--u)*1.15)] shadow-[0_6px_14px_rgba(80,20,20,0.3)] hover:from-[#62161a] hover:to-[#3f0a0d] transition-colors no-underline"
+              className="group inline-flex items-center justify-center gap-3 hero:gap-[calc(var(--u)*1.2)] w-full sm:w-auto hero:w-[calc(var(--u)*21)] px-8 py-3 hero:py-[calc(var(--u)*0.95)] rounded-md bg-gradient-to-b from-[#741a1e] to-[#4e0d10] border border-[#c9a25e] text-[#f6e3b8] font-serif text-lg hero:text-[length:max(1.0625rem,calc(var(--u)*1.36))] shadow-[0_6px_14px_rgba(80,20,20,0.3)] hover:from-[#62161a] hover:to-[#3f0a0d] transition-colors no-underline"
             >
               {t.button.label}
               <ArrowRight className="w-5 h-5 hero:w-[calc(var(--u)*1.4)] hero:h-[calc(var(--u)*1.4)] transition-transform group-hover:translate-x-1" strokeWidth={1.5} />

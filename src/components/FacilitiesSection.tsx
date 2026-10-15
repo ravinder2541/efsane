@@ -140,7 +140,7 @@ export default function FacilitiesSection({ locale = 'de' }: { locale?: 'de' | '
 
       <div className="relative z-10 flex-1 flex flex-col justify-start hero:justify-center px-5 pt-14 pb-[88vw] hero:pt-[calc(var(--u)*4)] hero:pb-[calc(var(--u)*3)] hero:pl-[calc(max(100vw,var(--h)*1.7728)*0.085)] hero:pr-0">
         <div className="max-w-xl mx-auto hero:mx-0 hero:max-w-none hero:w-[calc(var(--u)*29)] text-center hero:text-left">
-          <p className="flex items-center justify-center hero:justify-start gap-3 hero:gap-[calc(var(--u)*1.2)] font-garamond font-semibold text-[#d0a866] whitespace-nowrap tracking-[0.22em] text-sm hero:text-[length:calc(var(--u)*1.3)]">
+          <p className="flex items-center justify-center hero:justify-start gap-3 hero:gap-[calc(var(--u)*1.2)] font-garamond font-semibold text-[#d0a866] whitespace-nowrap tracking-[0.22em] text-base hero:text-[length:max(1.0625rem,calc(var(--u)*1.53))]">
             <span className="block w-6 hero:w-[calc(var(--u)*2.2)] h-px bg-current"></span>
             {t.eyebrow}
             <span className="block w-6 hero:w-[calc(var(--u)*2.2)] h-px bg-current"></span>
@@ -151,7 +151,7 @@ export default function FacilitiesSection({ locale = 'de' }: { locale?: 'de' | '
             <span className="block text-[#d4ab68]">{t.heading[1]}</span>
           </h2>
 
-          <p className="mt-[1.4svh] hero:mt-[calc(var(--u)*1.3)] font-garamond font-medium text-[#eadbc0] text-[length:min(4.3vw,2.2svh)] hero:text-[length:calc(var(--u)*1.35)] leading-[1.45]">
+          <p className="mt-[1.4svh] hero:mt-[calc(var(--u)*1.3)] font-garamond font-medium text-[#eadbc0] text-[length:min(4.3vw,2.2svh)] hero:text-[length:max(1.0625rem,calc(var(--u)*1.59))] leading-[1.45]">
             {t.intro}
           </p>
 
@@ -172,10 +172,10 @@ export default function FacilitiesSection({ locale = 'de' }: { locale?: 'de' | '
                       <Icon className="w-[50%] h-[50%] text-[#d4ab68]" strokeWidth={1.6} />
                     </div>
                     <div>
-                      <h3 className="font-garamond font-semibold text-[#d4ab68] text-[length:min(5.2vw,2.6svh)] hero:text-[length:calc(var(--u)*1.75)] leading-tight">
+                      <h3 className="font-garamond font-semibold text-[#d4ab68] text-[length:min(5.2vw,2.6svh)] hero:text-[length:max(1.25rem,calc(var(--u)*2.06))] leading-tight">
                         {f.title}
                       </h3>
-                      <p className="mt-0.5 hero:mt-[calc(var(--u)*0.3)] font-garamond font-medium text-[#eadbc0] text-[length:min(3.9vw,2svh)] hero:text-[length:calc(var(--u)*1.25)] leading-[1.35] hero:max-w-[calc(var(--u)*19)]">
+                      <p className="mt-0.5 hero:mt-[calc(var(--u)*0.3)] font-garamond font-medium text-[#eadbc0] text-[length:min(3.9vw,2svh)] hero:text-[length:max(1.0625rem,calc(var(--u)*1.47))] leading-[1.35] hero:max-w-[calc(var(--u)*19)]">
                         {f.text}
                       </p>
                     </div>

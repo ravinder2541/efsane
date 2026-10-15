@@ -86,7 +86,7 @@ export default function Navigation() {
             style={{ textDecoration: 'none' }}
           >
             <Image
-              src="/logo.png?v=2"
+              src={`/logo.png?v=${process.env.NEXT_PUBLIC_LOGO_VERSION}`}
               alt="Efsane Gasthaus Rudolph"
               width={2172}
               height={724}

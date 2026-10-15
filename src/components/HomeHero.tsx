@@ -125,7 +125,7 @@ export default function HomeHero({ locale = 'de' }: { locale?: 'de' | 'en' }) {
       <div className="relative z-10 flex-1 flex flex-col justify-start hero:justify-between gap-[3svh] px-5 pt-24 pb-[80vw] hero:gap-0 hero:pt-24 hero:pb-[calc(var(--u)*1.6)] hero:pl-[calc(var(--u)*7.8)] hero:pr-0">
           {/* Headline block */}
           <div className="hero:flex-1 hero:flex hero:flex-col hero:justify-start hero:pt-[calc(max(var(--h),56.3vw)*0.27-6rem)] hero:w-[calc(var(--u)*38)] text-center hero:text-left">
-            <p className="flex items-center justify-center hero:justify-start gap-3 font-cinzel font-semibold text-[#a8803a] whitespace-nowrap tracking-[0.15em] sm:tracking-[0.25em] text-xs sm:text-sm hero:text-[length:calc(var(--u)*1.14)]">
+            <p className="flex items-center justify-center hero:justify-start gap-3 font-cinzel font-semibold text-[#a8803a] whitespace-nowrap tracking-[0.15em] sm:tracking-[0.25em] text-sm sm:text-sm hero:text-[length:max(1.0625rem,calc(var(--u)*1.35))]">
               <ArrowOrnament />
               {t.tagline}
               <ArrowOrnament flip />
@@ -144,17 +144,17 @@ export default function HomeHero({ locale = 'de' }: { locale?: 'de' | 'en' }) {
               <ScrollDivider />
             </div>
 
-            <p className="mt-3 hero:mt-[calc(var(--u)*0.62)] font-garamond font-semibold text-[#2b1a10] text-[length:min(6vw,3.3svh)] sm:text-2xl hero:text-[length:calc(var(--u)*1.94)] leading-tight">
+            <p className="mt-3 hero:mt-[calc(var(--u)*0.62)] font-garamond font-semibold text-[#2b1a10] text-[length:min(6vw,3.3svh)] sm:text-2xl hero:text-[length:max(1.25rem,calc(var(--u)*2.29))] leading-tight">
               {t.subtitle}
             </p>
-            <p className="mt-3 hero:mt-[calc(var(--u)*0.44)] font-garamond font-medium text-[#3b2416] text-[length:min(4.5vw,2.5svh)] sm:text-lg sm:leading-[1.3] max-w-2xl mx-auto hero:mx-0 hero:text-[length:calc(var(--u)*1.16)] leading-[1.3] hero:max-w-[calc(var(--u)*30.8)]">
+            <p className="mt-3 hero:mt-[calc(var(--u)*0.44)] font-garamond font-medium text-[#3b2416] text-[length:min(4.5vw,2.5svh)] sm:text-lg sm:leading-[1.3] max-w-2xl mx-auto hero:mx-0 hero:text-[length:max(1.0625rem,calc(var(--u)*1.37))] leading-[1.3] hero:max-w-[calc(var(--u)*30.8)]">
               {t.intro}
             </p>
 
             <div className="mt-[2.5svh] sm:mt-7 hero:mt-[calc(var(--u)*1.41)] flex flex-col sm:flex-row gap-3 sm:gap-4 hero:gap-[calc(var(--u)*1.41)] justify-center hero:justify-start">
               <Link
                 href={t.reserve.href}
-                className="group inline-flex items-center justify-center gap-3 hero:gap-[calc(var(--u)*0.97)] whitespace-nowrap px-7 py-[min(14px,1.6svh)] sm:py-3.5 hero:px-[calc(var(--u)*2.11)] hero:py-[calc(var(--u)*0.75)] rounded-lg bg-gradient-to-b from-[#8e1f25] to-[#6c1519] text-[#fbf3e4] font-garamond font-semibold text-xl hero:text-[length:calc(var(--u)*1.28)] shadow-[0_6px_14px_rgba(80,20,20,0.35)] hover:from-[#7b1a1f] hover:to-[#5a1014] transition-colors no-underline"
+                className="group inline-flex items-center justify-center gap-3 hero:gap-[calc(var(--u)*0.97)] whitespace-nowrap px-7 py-[min(14px,1.6svh)] sm:py-3.5 hero:px-[calc(var(--u)*2.11)] hero:py-[calc(var(--u)*0.75)] rounded-lg bg-gradient-to-b from-[#8e1f25] to-[#6c1519] text-[#fbf3e4] font-garamond font-semibold text-xl hero:text-[length:max(1.0625rem,calc(var(--u)*1.51))] shadow-[0_6px_14px_rgba(80,20,20,0.35)] hover:from-[#7b1a1f] hover:to-[#5a1014] transition-colors no-underline"
               >
                 <CalendarDays className="w-6 h-6 hero:w-[calc(var(--u)*1.41)] hero:h-[calc(var(--u)*1.41)]" strokeWidth={1.6} />
                 {t.reserve.label}
@@ -162,7 +162,7 @@ export default function HomeHero({ locale = 'de' }: { locale?: 'de' | 'en' }) {
               </Link>
               <Link
                 href={t.menu.href}
-                className="group inline-flex items-center justify-center gap-3 hero:gap-[calc(var(--u)*0.88)] whitespace-nowrap px-7 py-[min(14px,1.6svh)] sm:py-3.5 hero:px-[calc(var(--u)*1.58)] hero:py-[calc(var(--u)*0.75)] rounded-lg border border-[#b08a45] bg-[#fbf5ea]/80 text-[#2b1a10] font-garamond font-semibold text-lg hero:text-[length:calc(var(--u)*1.06)] shadow-[0_3px_8px_rgba(80,50,20,0.12)] hover:bg-[#f3e6cf] transition-colors no-underline"
+                className="group inline-flex items-center justify-center gap-3 hero:gap-[calc(var(--u)*0.88)] whitespace-nowrap px-7 py-[min(14px,1.6svh)] sm:py-3.5 hero:px-[calc(var(--u)*1.58)] hero:py-[calc(var(--u)*0.75)] rounded-lg border border-[#b08a45] bg-[#fbf5ea]/80 text-[#2b1a10] font-garamond font-semibold text-lg hero:text-[length:max(1.0625rem,calc(var(--u)*1.25))] shadow-[0_3px_8px_rgba(80,50,20,0.12)] hover:bg-[#f3e6cf] transition-colors no-underline"
               >
                 <Utensils className="w-6 h-6 hero:w-[calc(var(--u)*1.32)] hero:h-[calc(var(--u)*1.32)] text-[#7b1a1f]" strokeWidth={2} />
                 {t.menu.label}
@@ -182,12 +182,12 @@ export default function HomeHero({ locale = 'de' }: { locale?: 'de' | 'en' }) {
                 )}
                 <div className="flex-1 text-center px-0.5 sm:px-2">
                   <FeatureIcon icon={f.icon} />
-                  <h3 className="mt-1.5 hero:mt-[calc(var(--u)*0.26)] font-garamond font-bold text-[#7b1a1f] text-[13px] sm:text-lg hero:text-[length:calc(var(--u)*1.06)] leading-[1.1] sm:leading-[1.1]">
+                  <h3 className="mt-1.5 hero:mt-[calc(var(--u)*0.26)] font-garamond font-bold text-[#7b1a1f] text-[15px] sm:text-lg hero:text-[length:max(1.0625rem,calc(var(--u)*1.25))] leading-[1.1] sm:leading-[1.1]">
                     {f.title[0]}
                     <br />
                     {f.title[1]}
                   </h3>
-                  <p className="mt-1 hero:mt-[calc(var(--u)*0.22)] font-garamond font-medium text-[#3b2416] hidden sm:block text-sm sm:leading-tight hero:text-[length:calc(var(--u)*0.84)] leading-tight">
+                  <p className="mt-1 hero:mt-[calc(var(--u)*0.22)] font-garamond font-medium text-[#3b2416] hidden sm:block text-base sm:leading-tight hero:text-[length:max(0.95rem,calc(var(--u)*0.99))] leading-tight">
                     {f.text[0]}
                     <br />
                     {f.text[1]}

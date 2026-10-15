@@ -35,7 +35,7 @@ export default function DatenschutzPage() {
       {/* Content */}
       <section className="section-padding bg-[#f8f1e6] text-[#3a332d]">
         <div className="container-max">
-          <div className="max-w-4xl mx-auto prose prose-lg prose-headings:font-serif prose-headings:text-[#2b1a10] prose-h2:text-[#7b1a1f] prose-p:text-[#3a332d] prose-li:text-[#3a332d] prose-strong:text-[#2b1a10] prose-a:text-[#7b1a1f] prose-li:marker:text-[#b08a45]">
+          <div className="max-w-4xl mx-auto prose prose-lg md:prose-xl prose-headings:font-serif prose-headings:text-[#2b1a10] prose-h2:text-[#7b1a1f] prose-p:text-[#3a332d] prose-li:text-[#3a332d] prose-strong:text-[#2b1a10] prose-a:text-[#7b1a1f] prose-li:marker:text-[#b08a45]">
             
             <h2>1. Datenschutz auf einen Blick</h2>
             
@@ -145,7 +145,7 @@ export default function DatenschutzPage() {
               Telefon: 06196 23640
             </p>
 
-            <p className="text-sm text-[#6b5d50] mt-8">
+            <p className="text-base text-[#6b5d50] mt-8">
               Stand: {new Date().toLocaleDateString('de-DE')}
             </p>
           </div>
