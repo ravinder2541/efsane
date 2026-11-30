@@ -338,7 +338,7 @@ export async function POST(request: NextRequest) {
                 <h3>📞 Kontakt & Anfahrt</h3>
                 <p><strong>Efsane Events</strong></p>
                 <p>Telefon: +49 (0) 6196 236 40 / +49 (0) 178 617 16 49</p>
-                <p>Öffnungszeiten: Di-Sa: 16:00-22:00, So: 12:00-22:00 (Mai-Okt) / 11:00-16:00 (Nov-Apr), Mo: Geschlossen</p>
+                <p>Öffnungszeiten: Di-So: 16:00-22:00, Mo: Geschlossen</p>
                 <p>E-Mail: info@efsane-events.de</p>
                 <p>Antwortzeit: Wir antworten innerhalb von 24h</p>
                 <p>Adresse: Alt Niederhofheim 30, 65835 Liederbach am Taunus</p>
@@ -384,7 +384,7 @@ Wir freuen uns auf Ihren Besuch!
 Kontakt & Anfahrt:
 Efsane Events
 Telefon: +49 (0) 6196 236 40 / +49 (0) 178 617 16 49
-Öffnungszeiten: Di-Sa: 16:00-22:00, So: 12:00-22:00 (Mai-Okt) / 11:00-16:00 (Nov-Apr), Mo: Geschlossen
+Öffnungszeiten: Di-So: 16:00-22:00, Mo: Geschlossen
 E-Mail: info@efsane-events.de
 Antwortzeit: Wir antworten innerhalb von 24h
 Adresse: Alt Niederhofheim 30, 65835 Liederbach am Taunus

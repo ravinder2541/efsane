@@ -206,7 +206,7 @@ export async function POST(request: NextRequest) {
             <h3 style="color: #1B4332; margin-top: 0;">Kontakt für Rückfragen</h3>
             <p><strong>Telefon:</strong> +49 (0) 6196 236 40 / +49 (0) 178 617 16 49<br>
             <strong>E-Mail:</strong> info@efsane-events.de<br>
-            <strong>Öffnungszeiten:</strong> Di-Sa: 16:00-22:00, So: 12:00-22:00 (Mai-Okt) / 11:00-16:00 (Nov-Apr), Mo: Geschlossen</p>
+            <strong>Öffnungszeiten:</strong> Di-So: 16:00-22:00, Mo: Geschlossen</p>
           </div>
           
           <p>Wir freuen uns darauf, Sie und Ihre Gäste in unserem traditionellen Gasthaus begrüßen zu dürfen!</p>
