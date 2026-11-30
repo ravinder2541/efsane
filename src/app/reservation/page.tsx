@@ -414,7 +414,8 @@ export default function ReservationPage() {
                   <div className="flex items-center space-x-3">
                     <Phone className="w-5 h-5 text-primary-600" />
                     <div>
-                      <p className="font-medium">06196 23640</p>
+                      <p className="font-medium"><a href="tel:+49619623640" className="hover:text-primary-600">+49 (0) 6196 236 40</a></p>
+                      <p className="font-medium"><a href="tel:+491786171649" className="hover:text-primary-600">+49 (0) 178 617 16 49</a></p>
                       <p className="text-sm text-gray-600">Wed-Sun: 16:00-22:00</p>
                     </div>
                   </div>

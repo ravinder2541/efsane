@@ -41,7 +41,7 @@ export default function Footer() {
         "Traditionelle deutsche Küche seit 1620. Perfekt für Geschäftstermine und private Feiern mit bis zu 300 Gästen.",
       openingHoursData: [
         { day: "Montag", time: "Geschlossen", closed: true },
-        { day: "Dienstag - Samstag", time: "16:00 - 22:00" },
+        { day: "Dienstag bis Samstag", time: "16:00 - 22:00" },
         { day: "Sonntag Mai - Oktober", time: "12:00 - 22:00" },
         { day: "Sonntag November - April", time: "11:00 - 16:00" },
       ],
@@ -69,7 +69,7 @@ export default function Footer() {
         "Traditional German cuisine since 1620. Perfect for business meetings and private celebrations with up to 300 guests.",
       openingHoursData: [
         { day: "Monday", time: "Closed", closed: true },
-        { day: "Tuesday - Saturday", time: "4:00 PM - 10:00 PM" },
+        { day: "Tuesday to Saturday", time: "4:00 PM - 10:00 PM" },
         { day: "Sunday May - October", time: "12:00 PM - 10:00 PM" },
         { day: "Sunday November - April", time: "11:00 AM - 4:00 PM" },
       ],
@@ -165,12 +165,10 @@ export default function Footer() {
 
               <div className="flex items-center space-x-3 group">
                 <Phone className="w-5 h-5 text-secondary-400 group-hover:scale-110 transition-transform" />
-                <a
-                  href="tel:+4961962364"
-                  className="text-sm opacity-80 hover:opacity-100 hover:text-secondary-400 transition-colors"
-                >
-                  06196 23640
-                </a>
+                <div className="flex flex-col">
+                  <a href="tel:+49619623640" className="text-sm opacity-80 hover:opacity-100 hover:text-secondary-400 transition-colors">+49 (0) 6196 236 40</a>
+                  <a href="tel:+491786171649" className="text-sm opacity-80 hover:opacity-100 hover:text-secondary-400 transition-colors">+49 (0) 178 617 16 49</a>
+                </div>
               </div>
 
               <div className="flex items-center space-x-3 group">

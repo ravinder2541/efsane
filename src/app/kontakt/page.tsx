@@ -67,7 +67,7 @@ export default function KontaktPage() {
     contactPage: "Kontakt",
     reservation: "Reservierung",
     address: "Alt Niederhofheim 30, 65835 Liederbach am Taunus",
-    phone: "06196 23640",
+    phone: "+49 (0) 6196 236 40 / +49 (0) 178 617 16 49",
     email: "info@efsane-events.de",
     mondayFriday: "Di-So",
     saturdaSunday: "Montag",
@@ -343,12 +343,10 @@ export default function KontaktPage() {
                     <h3 className="font-semibold text-primary-700 mb-1">
                       Telefon
                     </h3>
-                    <a
-                      href="tel:+4961962364"
-                      className="text-gray-600 hover:text-primary-600 transition-colors"
-                    >
-                      06196 23640
-                    </a>
+                    <div className="flex flex-col">
+                      <a href="tel:+49619623640" className="text-gray-600 hover:text-primary-600 transition-colors">+49 (0) 6196 236 40</a>
+                      <a href="tel:+491786171649" className="text-gray-600 hover:text-primary-600 transition-colors">+49 (0) 178 617 16 49</a>
+                    </div>
                   </div>
                 </div>
 

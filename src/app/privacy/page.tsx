@@ -80,7 +80,8 @@ export default function PrivacyPage() {
               Germany
             </p>
             <p>
-              Phone: +49 6196 23640<br />
+              Phone: +49 (0) 6196 236 40<br />
+              Mobile: +49 (0) 178 617 16 49<br />
               Email: info@efsane-events.de
             </p>
 
@@ -141,7 +142,8 @@ export default function PrivacyPage() {
             <p>
               <strong>Efsane Gasthaus Rudolph</strong><br />
               Email: info@efsane-events.de<br />
-              Phone: +49 6196 23640
+              Phone: +49 (0) 6196 236 40<br />
+              Mobile: +49 (0) 178 617 16 49
             </p>
 
             <p className="text-sm text-gray-600 mt-8">

@@ -81,7 +81,8 @@ export default function DatenschutzPage() {
               Deutschland
             </p>
             <p>
-              Telefon: 06196 23640<br />
+              Telefon: +49 (0) 6196 236 40<br />
+              Mobil: +49 (0) 178 617 16 49<br />
               E-Mail: info@efsane-events.de
             </p>
 
@@ -142,7 +143,7 @@ export default function DatenschutzPage() {
             <p>
               <strong>Efsane Gasthaus Rudolph</strong><br />
               E-Mail: info@efsane-events.de<br />
-              Telefon: 06196 23640
+              Telefon: +49 (0) 6196 236 40 / +49 (0) 178 617 16 49
             </p>
 
             <p className="text-sm text-gray-600 mt-8">

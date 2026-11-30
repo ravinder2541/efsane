@@ -78,7 +78,7 @@ export async function POST(request: NextRequest) {
             </div>
           </div>
           
-          <p>Bei Fragen erreichen Sie uns auch telefonisch unter <strong>06196 23640</strong> oder per E-Mail an <strong>info@efsane-events.de</strong>.</p>
+          <p>Bei Fragen erreichen Sie uns auch telefonisch unter <strong>+49 (0) 6196 236 40 / +49 (0) 178 617 16 49</strong> oder per E-Mail an <strong>info@efsane-events.de</strong>.</p>
           
           <p>Mit freundlichen Grüßen<br>
           Ihr Team vom Efsane Gasthaus Rudolph</p>
@@ -86,7 +86,7 @@ export async function POST(request: NextRequest) {
           <hr style="border: none; border-top: 1px solid #eee; margin: 30px 0;">
           <p style="font-size: 12px; color: #666;">
             Efsane Gasthaus Rudolph | Traditionelle deutsche Küche seit 1620<br>
-            Alt Niederhofheim 30, 65835 Liederbach am Taunus | Tel: 06196 23640
+            Alt Niederhofheim 30, 65835 Liederbach am Taunus | Tel: +49 (0) 6196 236 40 / +49 (0) 178 617 16 49
           </p>
         </div>
       </body>

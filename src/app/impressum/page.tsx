@@ -81,12 +81,10 @@ export default function ImpressumPage() {
                   <div className="space-y-3">
                     <div className="flex items-center space-x-3">
                       <Phone className="w-5 h-5 text-primary-600" />
-                      <a
-                        href="tel:+4961962364"
-                        className="text-gray-700 hover:text-primary-600 transition-colors"
-                      >
-                        06196 23640
-                      </a>
+                      <div className="flex flex-col">
+                        <a href="tel:+49619623640" className="text-gray-700 hover:text-primary-600 transition-colors">+49 (0) 6196 236 40</a>
+                        <a href="tel:+491786171649" className="text-gray-700 hover:text-primary-600 transition-colors">+49 (0) 178 617 16 49</a>
+                      </div>
                     </div>
                     <div className="flex items-center space-x-3">
                       <Mail className="w-5 h-5 text-primary-600" />

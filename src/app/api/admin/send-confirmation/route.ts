@@ -337,7 +337,7 @@ export async function POST(request: NextRequest) {
             <div class="contact-info">
                 <h3>📞 Kontakt & Anfahrt</h3>
                 <p><strong>Efsane Events</strong></p>
-                <p>Telefon: 06196 23640</p>
+                <p>Telefon: +49 (0) 6196 236 40 / +49 (0) 178 617 16 49</p>
                 <p>Öffnungszeiten: Mi-So: 16:00-22:00, Mo-Di: Geschlossen</p>
                 <p>E-Mail: info@efsane-events.de</p>
                 <p>Antwortzeit: Wir antworten innerhalb von 24h</p>
@@ -383,7 +383,7 @@ Wir freuen uns auf Ihren Besuch!
 
 Kontakt & Anfahrt:
 Efsane Events
-Telefon: 06196 23640
+Telefon: +49 (0) 6196 236 40 / +49 (0) 178 617 16 49
 Öffnungszeiten: Mi-So: 16:00-22:00, Mo-Di: Geschlossen
 E-Mail: info@efsane-events.de
 Antwortzeit: Wir antworten innerhalb von 24h
