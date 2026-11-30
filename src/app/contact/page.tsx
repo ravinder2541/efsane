@@ -68,7 +68,7 @@ export default function ContactPage() {
     address: "Alt Niederhofheim 30, 65835 Liederbach am Taunus",
     phone: "+49 (0) 6196 236 40 / +49 (0) 178 617 16 49",
     email: "info@efsane-events.de",
-    mondayFriday: "Tue-Sun",
+    mondayFriday: "Tue-Sat",
     saturdaSunday: "Monday",
     upTo300Guests: "Up to 300 guests",
     parkingSpaces: "parking spaces",
@@ -370,7 +370,7 @@ export default function ContactPage() {
                         <strong>Monday:</strong> <span className="text-red-600">Closed</span>
                       </p>
                       <p>
-                        <strong>Tuesday - Saturday:</strong> 4:00 PM - 10:00 PM
+                        <strong>Tuesday to Saturday:</strong> 4:00 PM - 10:00 PM
                       </p>
                       <p>
                         <strong>Sunday (May - Oct):</strong> 12:00 PM - 10:00 PM

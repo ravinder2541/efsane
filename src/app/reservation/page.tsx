@@ -416,7 +416,7 @@ export default function ReservationPage() {
                     <div>
                       <p className="font-medium"><a href="tel:+49619623640" className="hover:text-primary-600">+49 (0) 6196 236 40</a></p>
                       <p className="font-medium"><a href="tel:+491786171649" className="hover:text-primary-600">+49 (0) 178 617 16 49</a></p>
-                      <p className="text-sm text-gray-600">Wed-Sun: 16:00-22:00</p>
+                      <p className="text-sm text-gray-600">Tue-Sat: 4:00 PM-10:00 PM, Sun: 12:00 PM-10:00 PM (May-Oct) / 11:00 AM-4:00 PM (Nov-Apr), Closed Mon</p>
                     </div>
                   </div>
 
@@ -447,7 +447,7 @@ export default function ReservationPage() {
 
   <div className="text-sm space-y-2">
     <div className="flex justify-between">
-      <span>Tuesday - Saturday:</span>
+      <span>Tuesday to Saturday:</span>
       <span>4:00 PM - 10:00 PM</span>
     </div>
 

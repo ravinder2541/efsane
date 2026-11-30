@@ -61,21 +61,21 @@ export default function StructuredData({ type = 'restaurant', breadcrumbs }: Str
       "longitude": "8.5417"
     },
     "openingHours": [
-      "Mo-Fr 11:00-22:00",
-      "Sa-Su 12:00-23:00"
+      "Tu-Sa 16:00-22:00",
+      "Su 12:00-16:00"
     ],
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-        "opens": "11:00",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "16:00",
         "closes": "22:00"
       },
       {
         "@type": "OpeningHoursSpecification", 
-        "dayOfWeek": ["Saturday", "Sunday"],
+        "dayOfWeek": ["Sunday"],
         "opens": "12:00",
-        "closes": "23:00"
+        "closes": "16:00"
       }
     ],
     "priceRange": "€€€",
