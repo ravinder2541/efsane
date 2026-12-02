@@ -454,16 +454,6 @@ export default function ReservierungPage() {
     </div>
 
     <div className="flex justify-between">
-      <span>Sonntag (Mai - Okt):</span>
-      <span>12:00 - 22:00</span>
-    </div>
-
-    <div className="flex justify-between">
-      <span>Sonntag (Nov - Apr):</span>
-      <span>11:00 - 16:00</span>
-    </div>
-
-    <div className="flex justify-between">
       <span>Montag:</span>
       <span className="text-red-400 font-semibold">
         Geschlossen

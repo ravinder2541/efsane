@@ -42,8 +42,6 @@ export default function Footer() {
       openingHoursData: [
         { day: "Montag", time: "Geschlossen", closed: true },
         { day: "Dienstag bis Sonntag", time: "16:00 - 22:00" },
-        { day: "Sonntag Mai - Oktober", time: "12:00 - 22:00" },
-        { day: "Sonntag November - April", time: "11:00 - 16:00" },
       ],
     },
 
@@ -70,8 +68,6 @@ export default function Footer() {
       openingHoursData: [
         { day: "Monday", time: "Closed", closed: true },
         { day: "Tuesday to Sunday", time: "4:00 PM - 10:00 PM" },
-        { day: "Sunday May - October", time: "12:00 PM - 10:00 PM" },
-        { day: "Sunday November - April", time: "11:00 AM - 4:00 PM" },
       ],
     },
   };

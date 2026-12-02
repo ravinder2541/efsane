@@ -372,12 +372,6 @@ export default function ContactPage() {
                       <p>
                         <strong>Tuesday to Sunday:</strong> 4:00 PM - 10:00 PM
                       </p>
-                      <p>
-                        <strong>Sunday (May - Oct):</strong> 12:00 PM - 10:00 PM
-                      </p>
-                      <p>
-                        <strong>Sunday (Nov - Apr):</strong> 11:00 AM - 4:00 PM
-                      </p>
                     </div>
                   </div>
                 </div>

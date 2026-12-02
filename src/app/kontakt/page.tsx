@@ -382,12 +382,6 @@ export default function KontaktPage() {
                       <p>
                         <strong>Dienstag bis Sonntag:</strong> 16:00 - 22:00
                       </p>
-                      <p>
-                        <strong>Sonntag (Mai - Okt):</strong> 12:00 - 22:00
-                      </p>
-                      <p>
-                        <strong>Sonntag (Nov - Apr):</strong> 11:00 - 16:00
-                      </p>
                     </div>
                   </div>
                 </div>
